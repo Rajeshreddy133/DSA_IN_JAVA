@@ -1,6 +1,6 @@
 package BinarySearch;
 
-public class MinimunInRotatedSortedArray {
+public class MinimunInRotatedSortedArray {//For Unique Elements
     static int min(int arr[]){
         int low=0;
         int high=arr.length-1;
